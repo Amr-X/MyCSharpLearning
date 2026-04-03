@@ -1,0 +1,3 @@
+﻿using ConcurrentCollectionExamples;
+
+Examples.Run();
