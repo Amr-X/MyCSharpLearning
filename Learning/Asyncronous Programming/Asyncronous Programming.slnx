@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Async/">
+    <Project Path="Async/Await/Await.csproj" />
+  </Folder>
+</Solution>
